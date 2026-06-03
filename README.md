@@ -123,6 +123,7 @@ alembic history
 | `OMNIVOICE_DEVICE` | `cpu` or `cuda` for OmniVoice | `cpu` |
 | `OPENVOICE_DEVICE` | `cpu` or `cuda` for OpenVoice | `cpu` |
 | `OPENVOICE_CKPT` | Path to OpenVoice converter checkpoint | `checkpoints/converter` |
+| `CORS_ORIGINS` | Allowed origins for CORS (comma-separated) | `http://localhost:5173` |
 
 ---
 
@@ -205,18 +206,18 @@ services/
 
 | Method | Endpoint | Auth | Description |
 |---|---|---|---|
-| POST | /api/auth/register | No | Register |
-| POST | /api/auth/login | No | Login → JWT |
-| GET | /api/auth/profile | Yes | Current user |
-| POST | /api/voices/upload | Yes | Upload voice sample |
-| GET | /api/voices/ | Yes | List voices |
-| PATCH | /api/voices/{id}/rename | Yes | Rename voice |
-| DELETE | /api/voices/{id} | Yes | Delete voice + file |
-| POST | /api/generate/text-to-voice | Yes | Start TTS job |
-| POST | /api/generate/voice-to-voice | Yes | Start conversion job |
-| GET | /api/generate/status/{id} | Yes | Poll job status |
-| GET | /api/history/ | Yes | Generation history |
-| DELETE | /api/history/{id} | Yes | Delete + remove files |
+| POST | /api/v1/auth/register | No | Register |
+| POST | /api/v1/auth/login | No | Login → JWT |
+| GET | /api/v1/auth/profile | Yes | Current user |
+| POST | /api/v1/voices/upload | Yes | Upload voice sample |
+| GET | /api/v1/voices/ | Yes | List voices |
+| PATCH | /api/v1/voices/{id}/rename | Yes | Rename voice |
+| DELETE | /api/v1/voices/{id} | Yes | Delete voice + file |
+| POST | /api/v1/generate/text-to-voice | Yes | Start TTS job |
+| POST | /api/v1/generate/voice-to-voice | Yes | Start conversion job |
+| GET | /api/v1/generate/status/{id} | Yes | Poll job status |
+| GET | /api/v1/history/ | Yes | Generation history |
+| DELETE | /api/v1/history/{id} | Yes | Delete + remove files |
 | GET | /health | No | All subsystems |
 | GET | /health/database | No | DB only |
 | GET | /health/storage | No | Storage only |
