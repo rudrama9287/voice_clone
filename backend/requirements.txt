@@ -1,0 +1,36 @@
+# Web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.30
+psycopg[binary]>=3.2.2
+alembic==1.13.1
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+cryptography==42.0.8
+
+# Validation
+pydantic[email]>=2.9.0
+python-dotenv==1.0.1
+email-validator==2.1.1
+
+# Audio processing
+librosa==0.10.2
+soundfile==0.12.1
+ffmpeg-python==0.2.0
+numpy>=1.24.0
+
+# Deep learning
+torch>=2.1.0
+torchaudio>=2.1.0
+
+# AI models
+# OmniVoice — Text-to-Voice cloning
+omnivoice
+
+# OpenVoice V2 — Voice-to-Voice conversion (install separately)
+# pip install git+https://github.com/myshell-ai/OpenVoice.git

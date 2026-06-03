@@ -1,0 +1,55 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+venv/
+.venv/
+venv310/
+*venv*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Environment (secrets — never commit) ──────────────────────────────────────
+.env
+*.env.local
+*.env.production
+
+# ── Storage (user-generated data) ─────────────────────────────────────────────
+backend/uploads/
+backend/generated/
+backend/processed/
+uploads/
+generated/
+processed/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── AI model checkpoints (large binary files — use setup.sh/setup.ps1) ────────
+backend/checkpoints/
+checkpoints/
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
