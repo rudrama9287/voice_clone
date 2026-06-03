@@ -44,7 +44,7 @@ CREATE DATABASE voice_studio_db;
 **Windows (PowerShell):**
 ```powershell
 cd backend
-uv venv --python 3.11 venv
+uv venv --python 3.10 venv
 .\venv\Scripts\activate
 uv pip install -r requirements.txt
 
